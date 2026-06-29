@@ -1,0 +1,6 @@
+{
+  "name": "Trading Signal Monitor",
+  "description": "Lightweight TradingView-style web terminal to monitor Python bot signals, active trades, ICT models, PnL, and signal journal logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
