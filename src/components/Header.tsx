@@ -25,9 +25,9 @@ export default function Header({
   // Determine flash effect color
   let priceColor = "text-gh-text-main";
   if (price > prevPrice) {
-    priceColor = "text-gh-green-text font-bold animate-pulse";
+    priceColor = "text-gh-green-text font-bold";
   } else if (price < prevPrice) {
-    priceColor = "text-gh-red font-bold animate-pulse";
+    priceColor = "text-gh-red font-bold";
   }
 
   const formatTime = (isoString: string) => {
@@ -46,14 +46,11 @@ export default function Header({
         
         {/* Left Section: Logo & Asset Info */}
         <div className="flex items-center gap-3">
-          <div className="flex h-3 w-3 bg-gh-green rounded-full animate-pulse"></div>
+          <div className="flex h-3 w-3 bg-gh-green rounded-full"></div>
           <div>
             <div className="flex items-center gap-2">
               <span className="font-mono text-xs font-semibold tracking-wider text-gh-text-muted uppercase">
                 BZU Signal Bot v6.6
-              </span>
-              <span className="flex items-center gap-1 rounded bg-gh-green/10 px-1.5 py-0.5 text-[10px] font-medium text-gh-green-text ring-1 ring-gh-green/20">
-                LIVE_FEED
               </span>
             </div>
             <h1 className="font-sans text-lg font-bold tracking-tight text-white sm:text-xl">
