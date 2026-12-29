@@ -228,7 +228,7 @@ export default function App() {
                 </h2>
               </div>
               {data?.active_trade && (
-                <span className="animate-pulse flex items-center gap-1 text-[10px] text-gh-green-text font-mono font-semibold">
+                <span className="flex items-center gap-1 text-[10px] text-gh-green-text font-mono font-semibold">
                   <span className="h-1.5 w-1.5 rounded-full bg-gh-green"></span>
                   Угода Відкрита
                 </span>
